@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  width: 250px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.out-of-stock {
+  background-color: #e0e0e0;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+.stock-warning {
+  color: red;
+  font-weight: bold;
+  text-transform: uppercase;
+}
